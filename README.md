@@ -18,11 +18,11 @@ I specialize in building scalable back-end applications and love staying up to d
   <h2>Tech Stack</h2>
 
   <h4>AI</h4>
-  <a href="https://code.claude.com/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/claude-code.svg" height="50" alt="Claude Code" /></a>
-  <a href="https://openai.com/codex/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/codex.svg" height="50" alt="Codex" /></a>
-  <a href="https://gemini.google.com/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/gemini.svg" height="50" alt="Gemini" /></a>
-  <a href="https://cursor.com/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/cursor.svg" height="50" alt="Cursor" /></a>
-  <a href="https://windsurf.com/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/windsurf.svg" height="50" alt="Windsurf" /></a>
+  <a href="https://code.claude.com/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/claude-code.svg" width="50" height="50" alt="Claude Code" /></a>
+  <a href="https://openai.com/codex/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/codex.svg" width="50" height="50" alt="Codex" /></a>
+  <a href="https://gemini.google.com/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/gemini.svg" width="50" height="50" alt="Gemini" /></a>
+  <a href="https://cursor.com/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/cursor.svg" width="50" height="50" alt="Cursor" /></a>
+  <a href="https://windsurf.com/"><img src="https://raw.githubusercontent.com/MatiasCarabella/portfolio/6d7b26fe114183e7ffb2e1f2d1933d5e4e94ecc7/assets/tech-icons/windsurf.svg" width="50" height="50" alt="Windsurf" /></a>
 
   <h4>Languages</h4>
   <a href="https://www.java.com/"><img src="https://github.com/devicons/devicon/blob/master/icons/java/java-plain.svg" height="50" alt="Java" /></a>
